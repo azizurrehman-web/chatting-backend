@@ -1,0 +1,6 @@
+{
+  "name": "PulseWire",
+  "description": "Real-time Node.js, Express.js, and Socket.io chatting, media messaging, and WebRTC audio/video calling server with frontend integration docs.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
